@@ -6,7 +6,7 @@
 
 <br/>
 
-<a href="#-projects"><img src="https://img.shields.io/badge/projects-49_shipped-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="49 projects shipped"/></a>
+<a href="#-projects"><img src="https://img.shields.io/badge/projects-70_shipped-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="70 projects shipped"/></a>
 <a href="#-how-i-build"><img src="https://img.shields.io/badge/CI-green_on_every_repo-2ea44f?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI green on every repo"/></a>
 <a href="#-education"><img src="https://img.shields.io/badge/M.S._CS-AI_concentration-1f6feb?style=for-the-badge&logo=academia&logoColor=white" alt="M.S. Computer Science, AI concentration"/></a>
 <a href="#-roles-im-open-to"><img src="https://img.shields.io/badge/status-open_to_opportunities-8957e5?style=for-the-badge" alt="Open to opportunities"/></a>
@@ -14,7 +14,7 @@
 
 <br/><br/>
 
-<img src="assets/stats.svg" alt="Highlights: 49 projects shipped, 92% grounded answer accuracy, 0 prompt-injection data changes, 32 infrastructure tests" width="100%"/>
+<img src="assets/stats.svg" alt="Highlights: 70 projects shipped, 92% grounded answer accuracy, 0 prompt-injection data changes, 32 infrastructure tests" width="100%"/>
 
 <p align="center">
 <a href="#-featured-project">Featured</a> ·
@@ -35,15 +35,15 @@
 > **Recruiter summary (20 seconds)**
 > - **Who:** AI, ML & Cloud Engineer and Full-Stack Developer, who also builds WordPress sites and runs digital marketing.
 > - **Education:** M.S. Computer Science (concentration in Artificial Intelligence) · B.Sc. Information Systems.
-> - **Proof:** 49 production-grade projects with tests, CI and **measured results**, from RAG and LLM agents to ML models and an AWS landing zone.
+> - **Proof:** 70 production-grade projects with tests, CI and **measured results**, from RAG and LLM agents to ML models, storage engines, mobile apps and an AWS landing zone.
 > - **Strengths:** shipping end to end (data → model → API → UI → infrastructure), honest evaluation, and security by default.
 > - **Status:** available for hire, based in the United States. Start with the [featured project](#-featured-project).
 
 ### ⚡ Currently
 
-- ✅ **Just shipped** [`distributed-ai-inference`](https://github.com/codeROCK-IZZY/distributed-ai-inference): a Go inference gateway with admission control, tenant isolation and failover on Kubernetes
-- ✅ **Also new** [`aws-mlops-platform`](https://github.com/codeROCK-IZZY/aws-mlops-platform): promotion gates, drift-triggered retraining and SageMaker canary deploys
-- 💬 **Ask me about** RAG that cites its sources, guarding LLM agents with human approval, telling real model drift from noise, and testing infrastructure without an AWS account
+- ✅ **Just shipped 21 projects**: LangGraph agents ([`retention-uplift-agent`](https://github.com/codeROCK-IZZY/retention-uplift-agent), [`text-to-sql-analyst`](https://github.com/codeROCK-IZZY/text-to-sql-analyst)), AWS security ([`iam-least-privilege`](https://github.com/codeROCK-IZZY/iam-least-privilege), [`aws-secret-rotation`](https://github.com/codeROCK-IZZY/aws-secret-rotation)), systems ([`lsm-storage-engine`](https://github.com/codeROCK-IZZY/lsm-storage-engine), [`collab-editor-crdt`](https://github.com/codeROCK-IZZY/collab-editor-crdt)), WordPress and React Native apps
+- 🧪 **Every one measured**: each README leads with an evaluation against the usual approach, including the results that missed their target
+- 💬 **Ask me about** RAG that cites its sources, guarding LLM agents with human approval, crash-testing a storage engine, and testing infrastructure without an AWS account
 
 ---
 
@@ -53,7 +53,7 @@ class Rocklyn(AIEngineer, MLEngineer, CloudEngineer, FullStackDeveloper):
 
     roles     = ["AI Engineer", "ML Engineer", "LLM / GenAI Engineer", "MLOps Engineer",
                  "Cloud & Platform Engineer", "Full-Stack Developer"]
-    languages = ["Python", "TypeScript", "SQL", "HCL", "PHP"]
+    languages = ["Python", "TypeScript", "Go", "SQL", "HCL", "PHP"]
     education = {"M.S. Computer Science": "concentration in Artificial Intelligence",
                  "B.Sc. Information Systems": "technology in service of the business"}
 
@@ -655,6 +655,233 @@ A career operating system that only says what the candidate confirmed: a **Knowl
 
 </td>
 <td valign="top">
+
+### 🧮 [Text-to-SQL Analyst](https://github.com/codeROCK-IZZY/text-to-sql-analyst)
+Ask a sales warehouse questions in plain English; the agent never writes SQL, so it can't invent a definition or open the database.
+
+📊 **87.5%** correct on 40 held-out questions written before the planner existed · **0 of 26** SQL attacks that get through both guards (25 of 26 with no guard) · **10 of 10** unanswerable questions refused instead of guessed
+
+`Python` `LangGraph` `LangChain` `Claude API` `sqlglot` `SQLite`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 🎧 [Support Triage Agent](https://github.com/codeROCK-IZZY/support-triage-agent)
+Answers the support tickets it can be trusted with, and hands the rest to the right team with a summary.
+
+📊 **0.050 vs 0.305** calibration error after temperature scaling vs raw scores · **0** urgent or injection tickets answered automatically · **0 of 85** personal details left after redaction
+
+`Python` `LangGraph` `LangChain` `Claude API` `scikit-learn` `BM25`
+
+</td>
+<td valign="top">
+
+### 🧹 [Data Quality Agent](https://github.com/codeROCK-IZZY/data-quality-agent)
+Learns what normal looks like for a table, then quarantines bad batches and says which column broke.
+
+📊 **0%** false alarms on normal days (naive rules: 10%) · **100%** of injected failures detected and localised (naive rules: 53%) · **11** rule kinds proposed with plain-language reasons
+
+`Python` `LangGraph` `LangChain` `pandas` `NumPy`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 🏦 [Bank Reconciliation Agent](https://github.com/codeROCK-IZZY/bank-reconciliation-agent)
+Matches bank payments to invoices automatically only when the money adds up, and never closes an invoice on a guess.
+
+📊 **90.6% vs 44.2%** payments matched automatically vs exact-match rules · **0** wrong automatic matches · **92.4%** of the rest have the right invoice in the suggestions
+
+`Python` `LangGraph` `LangChain` `Claude API`
+
+</td>
+<td valign="top">
+
+### 📬 [Retention Uplift Agent](https://github.com/codeROCK-IZZY/retention-uplift-agent)
+Plans retention campaigns by who the email will change, not who is likely to leave, measured on a real randomized experiment.
+
+📊 **+33 per 1,000** extra visits from emails vs churn-risk targeting at the top 30% [10, 55] · **486 vs 962** customers harmed by contact, uplift vs churn targeting (simulation) · **0** flawed emails sent when 25% of drafts were deliberately broken
+
+`Python` `LangGraph` `LangChain` `Claude API` `scikit-learn` `pandas`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 🏢 [AWS SaaS Tenant Isolation](https://github.com/codeROCK-IZZY/aws-saas-tenant-isolation)
+A multi-tenant backend where one tenant can't read another's data even when the application code has a bug.
+
+📊 **0 of 12** cross-tenant attacks that leak with scoped credentials (11 of 12 with shared ones) · **24.5% to 99.4%** small tenants' requests served during a noisy-neighbour flood · **127** Checkov checks passed
+
+`Python` `Terraform` `AWS Lambda` `DynamoDB` `S3` `IAM ABAC`
+
+</td>
+<td valign="top">
+
+### 📟 [AWS SLO Burn-Rate Alerting](https://github.com/codeROCK-IZZY/aws-slo-alerting)
+Pages when the error budget is really at risk, and stays quiet on blips, as CloudWatch composite alarms.
+
+📊 **0** false pages in 60 simulated months (static thresholds: up to 157 a month) · **60 of 60** slow burns caught · **29 vs 350 min** to clear after recovery, short-window check vs long window only
+
+`Terraform` `CloudWatch` `Python` `Checkov`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 🐤 [AWS Canary Deployments](https://github.com/codeROCK-IZZY/aws-canary-deployments)
+Rolls a release back when it is worse than the version it replaces, judged with statistics instead of fixed thresholds.
+
+📊 **88%** bad releases caught, with 2% of good ones rolled back · **97% / 89%** caught / wrongly rolled back by static thresholds · **114** Checkov checks passed, 0 failed
+
+`Terraform` `ECS Fargate` `CodeDeploy` `AWS Lambda` `Python` `Checkov`
+
+</td>
+<td valign="top">
+
+### 🔐 [Least-Privilege IAM from CloudTrail](https://github.com/codeROCK-IZZY/iam-least-privilege)
+Generates tight IAM policies from what roles actually did, and measures what they would have broken first.
+
+📊 **0%** next-month calls denied by the chosen policies · **2.3%** of today's permissions kept · **32 to 1** stolen-credential attacks allowed, before vs after
+
+`Python` `Terraform` `AWS Lambda` `CloudTrail` `IAM` `moto`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 🔑 [Zero-Downtime Secret Rotation](https://github.com/codeROCK-IZZY/aws-secret-rotation)
+Rotates database passwords without a single failed login, even when a rotation dies halfway.
+
+📊 **0 vs 1,938** failed logins per rotation, alternating vs single user · **0 vs 6,473** failed logins when a rotation dies halfway · **48** Checkov checks passed, 0 failed
+
+`Python` `AWS Lambda` `Secrets Manager` `PostgreSQL` `Terraform` `Checkov`
+
+</td>
+<td valign="top">
+
+### 📒 [Payments Ledger](https://github.com/codeROCK-IZZY/payments-ledger)
+A double-entry ledger that stays correct under concurrency, retries and crashes.
+
+📊 **0** violations with every protection on · **13 / 250** overdrafts without row locks / duplicates without idempotency · **$655.96** created from nothing with the balance check off
+
+`TypeScript` `PostgreSQL` `Fastify` `fast-check` `Vitest`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 🚦 [Distributed Rate Limiter](https://github.com/codeROCK-IZZY/distributed-rate-limiter)
+Five rate-limiting algorithms in Go, in memory and in Redis, measured on a cluster where clocks disagree.
+
+📊 **101 vs ~1,001** requests let through for a limit of 100, Redis sliding log vs per-instance limits · **101 vs 175** with skewed clocks, Redis time vs client clocks · **136** during a Redis outage with the local fallback
+
+`Go` `Redis` `Lua`
+
+</td>
+<td valign="top">
+
+### 📥 [Durable Job Queue](https://github.com/codeROCK-IZZY/durable-job-queue)
+A job queue on PostgreSQL that loses nothing, runs side effects once and fences out stale workers.
+
+📊 **0** jobs lost, double charges and stale writes with every protection on · **227 / 2,883** duplicate charges without effect_once / with read-then-claim · **73 / 154** stale writes without fencing / lost jobs without the reaper
+
+`Python` `PostgreSQL` `psycopg`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 💾 [LSM-Tree Storage Engine](https://github.com/codeROCK-IZZY/lsm-storage-engine)
+A key-value store built like RocksDB, with 500 simulated power failures and every safety step shown to matter.
+
+📊 **0 of 500** crash trials that lost an acknowledged write (up to 499 with a step removed) · **500 of 500** single-bit flips detected by block checksums (411 silent errors without) · **34** writes per fsync with group commit at 64 writers
+
+`Go`
+
+</td>
+<td valign="top">
+
+### ✍️ [Collaborative Editor (Fugue CRDT)](https://github.com/codeROCK-IZZY/collab-editor-crdt)
+Real-time text editing that converges offline and keeps concurrent words whole, where RGA interleaves them.
+
+📊 **100%** of words kept intact under Fugue, typed forwards or backwards · **0%** intact under RGA for words typed backwards · **39%** of keystrokes kept by last-writer-wins
+
+`TypeScript` `Node.js` `Server-Sent Events` `Vitest` `fast-check` `Playwright`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 🍽️ [Restaurant Menu & Pickup Orders](https://github.com/codeROCK-IZZY/restaurant-menu-orders)
+A WordPress plugin for menus and pickup orders that gets opening hours, prices and capacity right.
+
+📊 **24 of 24** opening-hours cases right (naive: 11) · **0 of 10** price-tampering attempts accepted (naive: 9) · **5 vs 14** orders accepted for a 5-order slot under concurrency
+
+`PHP` `WordPress` `Interactivity API` `REST API` `MariaDB` `PHPStan`
+
+</td>
+<td valign="top">
+
+### 🧾 [Tamper-Evident Audit Log](https://github.com/codeROCK-IZZY/tamper-evident-audit-log)
+A WordPress audit log where edited, deleted or reordered entries are detected.
+
+📊 **11 of 11** tampering cases detected (0, 4 and 10 of 11 for weaker designs) · **0 vs 37** chain errors under concurrency, locked vs naive · **1** named lock per write
+
+`PHP` `WordPress` `MySQL` `PHPStan`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 🔥 [Hearth Block Theme](https://github.com/codeROCK-IZZY/hearth-restaurant-theme)
+A WordPress block theme for restaurants: hours and ordering up front, half the weight of the default theme.
+
+📊 **0** axe WCAG 2.2 AA violations · **124 vs 285 KB** page weight on the same three pages vs Twenty Twenty-Five · **24 of 24** colour pairs passing AA in every palette
+
+`WordPress` `theme.json` `Block patterns` `axe-core` `Playwright` `Docker`
+
+</td>
+<td valign="top">
+
+### 🎓 [Lesson Path (WordPress LMS)](https://github.com/codeROCK-IZZY/lesson-path)
+Courses and quizzes where answers never reach the browser and certificates can't be forged.
+
+📊 **0 of 2 vs 2 of 2** quizzes whose answers a learner can read, vs a typical plugin · **1 vs 13** certificates from 40 simultaneous final submissions · **100% vs 0%** dripped lessons opening at local midnight across DST
+
+`PHP` `WordPress` `REST API` `MariaDB` `PHPStan` `Docker`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 💊 [Dosewise (Mobile)](https://github.com/codeROCK-IZZY/dosewise)
+Medication reminders that stay right across time zones, clock changes and iOS's 64-notification limit.
+
+📊 **0% vs 20.6%** daily reminders at the wrong local time, vs 24-hour timers · **85.9% vs 74.5%** doses reminded when the app is opened every 1-2 weeks · **233** reminders calendar triggers never fire in DST gaps
+
+`React Native` `Expo` `TypeScript` `SQLite` `Vitest`
+
+</td>
+<td valign="top">
+
+### 📋 [Fieldcheck (Offline-First Mobile)](https://github.com/codeROCK-IZZY/fieldcheck)
+An inspection app where several people work offline and nobody's work is lost when they reconnect.
+
+📊 **0 vs 63%** latest edits lost on a lossy network, vs last-save-wins · **0 vs 843** duplicate comments vs retries without idempotency keys · **100%** of devices agree after sync
+
+`React Native` `Expo` `TypeScript` `Node.js` `Vitest`
 
 </td>
 </tr>
