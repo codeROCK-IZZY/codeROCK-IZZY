@@ -6,7 +6,7 @@
 
 <br/>
 
-<a href="#-projects"><img src="https://img.shields.io/badge/projects-75_shipped-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="75 projects shipped"/></a>
+<a href="#-projects"><img src="https://img.shields.io/badge/projects-76_shipped-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="76 projects shipped"/></a>
 <a href="#-how-i-build"><img src="https://img.shields.io/badge/CI-green_on_every_repo-2ea44f?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI green on every repo"/></a>
 <a href="#-education"><img src="https://img.shields.io/badge/M.S._CS-AI_concentration-1f6feb?style=for-the-badge&logo=academia&logoColor=white" alt="M.S. Computer Science, AI concentration"/></a>
 <a href="#-roles-im-open-to"><img src="https://img.shields.io/badge/status-open_to_opportunities-8957e5?style=for-the-badge" alt="Open to opportunities"/></a>
@@ -14,7 +14,7 @@
 
 <br/><br/>
 
-<img src="assets/stats.svg" alt="Highlights: 75 projects shipped, 92% grounded answer accuracy, 0 prompt-injection data changes, 32 infrastructure tests" width="100%"/>
+<img src="assets/stats.svg" alt="Highlights: 76 projects shipped, 92% grounded answer accuracy, 0 prompt-injection data changes, 32 infrastructure tests" width="100%"/>
 
 <p align="center">
 <a href="#-featured-project">Featured</a> ·
@@ -35,13 +35,14 @@
 > **Recruiter summary (20 seconds)**
 > - **Who:** AI, ML & Cloud Engineer and Full-Stack Developer, who also builds WordPress sites and runs digital marketing.
 > - **Education:** M.S. Computer Science (concentration in Artificial Intelligence) · B.Sc. Information Systems.
-> - **Proof:** 75 production-grade projects with tests, CI and **measured results**, from RAG and LLM agents to ML models, storage engines, mobile apps and an AWS landing zone.
+> - **Proof:** 76 production-grade projects with tests, CI and **measured results**, from RAG and LLM agents to ML models, storage engines, mobile apps and an AWS landing zone.
 > - **Strengths:** shipping end to end (data → model → API → UI → infrastructure), honest evaluation, and security by default.
 > - **Status:** available for hire, based in the United States. Start with the [featured project](#-featured-project).
 
 ### ⚡ Currently
 
-- 🆕 **Newest: [Leafcheck](https://github.com/codeROCK-IZZY/crop-doctor)**, photograph a sick leaf and get the closest matches among 27 conditions on 13 crops, how sure it is, and sourced extension advice ([live demo](https://aiuhtu64amwzsh6aqy4ufwzczq0vmhbi.lambda-url.us-east-1.on.aws/)); a lab-photo model scoring **97%** on lab photos fell to **44%** on real field photos, so it trains on field photos: **78%** first guess and **98%** top-3 on 236 held-out field photos when told the plant
+- 🆕 **Newest: [Itemize](https://github.com/codeROCK-IZZY/medical-bill-fighter)**, upload a medical bill (PDF, photo or text) and it re-adds every line, marks likely errors, says which federal billing protections apply and writes the letters ([live demo](https://bkm56jnwxtltzjeilh5md55g2u0ussdr.lambda-url.us-east-1.on.aws/)); **8/8** amounts due read right on held-out hospital sample bills and **94/96** planted errors caught on held-out synthetic statements, while its arithmetic checks still misfired on **3 of 5** correct real bills, which the app now tells users
+- 🌿 **[Leafcheck](https://github.com/codeROCK-IZZY/crop-doctor)**, photograph a sick leaf and get the closest matches among 27 conditions on 13 crops, how sure it is, and sourced extension advice ([live demo](https://aiuhtu64amwzsh6aqy4ufwzczq0vmhbi.lambda-url.us-east-1.on.aws/)); a lab-photo model scoring **97%** on lab photos fell to **44%** on real field photos, so it trains on field photos: **78%** first guess and **98%** top-3 on 236 held-out field photos when told the plant
 - 🔍 **[Second Look](https://github.com/codeROCK-IZZY/scam-shield)**, paste a suspicious text and see the warning signs quoted from it, where the link really goes and what to do next ([live demo](https://xun7w3ieoxqhwbu4snhyz6r7ee0xlkyr.lambda-url.us-east-1.on.aws/)); **0** false alarms on 80 ordinary modern texts, where the benchmark-trained model alone flagged up to **40%**
 - 🧾 **[Claimable](https://github.com/codeROCK-IZZY/benefits-navigator)**, describe a household in plain words and see which of 8 U.S. benefit programs it likely qualifies for, with the rule behind every answer ([live demo](https://mn3hwv5nncxk3dhl7n5lf3zfrq0btoyv.lambda-url.us-east-1.on.aws/)); **100%** agreement with PolicyEngine US on SNAP and tax-credit eligibility for 400 held-out households
 - 🔎 **[TrialScout](https://github.com/codeROCK-IZZY/clinical-trial-matcher)**, finds clinical trials recruiting now for a patient description and checks every eligibility criterion with evidence ([live demo](https://75hzjrywze3gcawr3rnh7j6uby0pabvg.lambda-url.us-east-1.on.aws/)); held-out NDCG@10 **0.513** on TREC 2022
@@ -120,6 +121,20 @@ its source with the **page, line or timestamp**. When the files don't contain th
 ## 🚀 Projects
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+### 🧾 [Itemize: Medical Bill Checker](https://github.com/codeROCK-IZZY/medical-bill-fighter)
+**[▶ Try the live demo](https://bkm56jnwxtltzjeilh5md55g2u0ussdr.lambda-url.us-east-1.on.aws/)** · runs free on AWS Lambda
+
+Upload a medical bill as a **PDF, phone photo or text**. Itemize rebuilds the bill's table, **re-adds every line** and marks what looks wrong: duplicates, totals and balances that don't add up, payments not taken off, charges outside your hospital stay, extra room nights, or more than your EOB says you owe. It then says which **No Surprises Act**, Medicare and **IRS 501(r)** financial-assistance rules apply and writes the letters to send. **OCR** with PaddleOCR models on ONNX Runtime (CPU), no LLM, every legal sentence sourced, evaluation frozen before the parser and each held-out set scored once.
+
+📊 **8/8** amounts due on held-out hospital sample bills · **160/160** amounts due and **94/96** planted errors caught on held-out synthetic statements (2 of 64 clean ones wrongly flagged) · **12/12** CMS No Surprises Act examples · the honest part: arithmetic checks misfired on **3 of 5** correct real bills, and the app now says so on every such finding
+
+`OCR` `ONNX Runtime` `pdfplumber` `FastAPI` `No Surprises Act` `AWS Lambda`
+
+</td>
+</tr>
 <tr>
 <td colspan="2" valign="top">
 
