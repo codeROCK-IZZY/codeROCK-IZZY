@@ -120,6 +120,8 @@ its source with the **page, line or timestamp**. When the files don't contain th
 <td colspan="2" valign="top">
 
 ### 🩺 [Chartwise: Clinical Records Agent](https://github.com/codeROCK-IZZY/clinical-records-agent)
+**[▶ Try the live demo](https://lfxm3r6vbxfivwwcuhgsto64l40fqjti.lambda-url.us-east-1.on.aws/)** · runs free on AWS Lambda
+
 Reads **any patient document** (scanned and handwriting-style prescriptions, lab PDFs, discharge summaries, Word letters, FHIR) into one record where **every fact cites its page and passage**. Builds the current medication list from a **time-aware timeline**, catches **out-of-date pharmacy lists, allergy conflicts and interactions**, and lets clinicians ask **Nora**, a LangGraph agent that says "not in the record" instead of guessing. Identifiers are **masked before any model sees text**; roles, break-the-glass access and a **hash-chained audit log**; an **MCP server** for AI coding assistants.
 
 📊 On a **sealed** set of unseen patients: medicines **F1 0.997** · **179/179** documents filed to the right patient · **16/16** planted safety problems caught · **98.5%** of questions answered correctly · **0** actions from injected instructions
