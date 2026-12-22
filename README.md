@@ -126,7 +126,7 @@ its source with the **page, line or timestamp**. When the files don't contain th
 
 Describe a household in plain words and see which of **8 U.S. programs** it likely qualifies for (SNAP, Medicaid, CHIP, WIC, school meals, Lifeline, EITC, Child Tax Credit), **how much**, where to apply and what to bring. A **rules engine** applies FY2027 SNAP, 2026 poverty and 2026 tax figures, and **every step cites its regulation**. A **LangGraph** agent lets a free model fill only the gaps the rule reader left, and only with a **quote whose numbers produce the value**; it never decides eligibility.
 
-📊 Against PolicyEngine US on 400 held-out households: **100%** agreement on SNAP, EITC and CTC eligibility · **94.8%** agree on all 8 programs at once · reader **97.8%** of fields right on held-out descriptions · the comparison caught an EITC formula bug that hand-written tests had passed
+📊 Against PolicyEngine US on 400 held-out households: **100%** agreement on SNAP, EITC and CTC eligibility · **94.8%** agree on all 8 programs at once · reader **97.8%** of fields right on held-out descriptions · the comparison caught two EITC bugs my unit tests had missed
 
 `LangGraph` `FastAPI` `Pydantic` `rules engine` `PolicyEngine US (reference)` `AWS Lambda`
 
