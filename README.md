@@ -6,7 +6,7 @@
 
 <br/>
 
-<a href="#-projects"><img src="https://img.shields.io/badge/projects-74_shipped-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="74 projects shipped"/></a>
+<a href="#-projects"><img src="https://img.shields.io/badge/projects-75_shipped-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="75 projects shipped"/></a>
 <a href="#-how-i-build"><img src="https://img.shields.io/badge/CI-green_on_every_repo-2ea44f?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI green on every repo"/></a>
 <a href="#-education"><img src="https://img.shields.io/badge/M.S._CS-AI_concentration-1f6feb?style=for-the-badge&logo=academia&logoColor=white" alt="M.S. Computer Science, AI concentration"/></a>
 <a href="#-roles-im-open-to"><img src="https://img.shields.io/badge/status-open_to_opportunities-8957e5?style=for-the-badge" alt="Open to opportunities"/></a>
@@ -14,7 +14,7 @@
 
 <br/><br/>
 
-<img src="assets/stats.svg" alt="Highlights: 74 projects shipped, 92% grounded answer accuracy, 0 prompt-injection data changes, 32 infrastructure tests" width="100%"/>
+<img src="assets/stats.svg" alt="Highlights: 75 projects shipped, 92% grounded answer accuracy, 0 prompt-injection data changes, 32 infrastructure tests" width="100%"/>
 
 <p align="center">
 <a href="#-featured-project">Featured</a> ·
@@ -35,13 +35,14 @@
 > **Recruiter summary (20 seconds)**
 > - **Who:** AI, ML & Cloud Engineer and Full-Stack Developer, who also builds WordPress sites and runs digital marketing.
 > - **Education:** M.S. Computer Science (concentration in Artificial Intelligence) · B.Sc. Information Systems.
-> - **Proof:** 74 production-grade projects with tests, CI and **measured results**, from RAG and LLM agents to ML models, storage engines, mobile apps and an AWS landing zone.
+> - **Proof:** 75 production-grade projects with tests, CI and **measured results**, from RAG and LLM agents to ML models, storage engines, mobile apps and an AWS landing zone.
 > - **Strengths:** shipping end to end (data → model → API → UI → infrastructure), honest evaluation, and security by default.
 > - **Status:** available for hire, based in the United States. Start with the [featured project](#-featured-project).
 
 ### ⚡ Currently
 
-- 🆕 **Newest: [Second Look](https://github.com/codeROCK-IZZY/scam-shield)**, paste a suspicious text and see the warning signs quoted from it, where the link really goes and what to do next ([live demo](https://xun7w3ieoxqhwbu4snhyz6r7ee0xlkyr.lambda-url.us-east-1.on.aws/)); **0** false alarms on 80 ordinary modern texts, where the benchmark-trained model alone flagged up to **40%**
+- 🆕 **Newest: [Leafcheck](https://github.com/codeROCK-IZZY/crop-doctor)**, photograph a sick leaf and get the closest matches among 27 conditions on 13 crops, how sure it is, and sourced extension advice ([live demo](https://aiuhtu64amwzsh6aqy4ufwzczq0vmhbi.lambda-url.us-east-1.on.aws/)); a lab-photo model scoring **97%** on lab photos fell to **44%** on real field photos, so it trains on field photos: **78%** first guess, **98%** top-3 on 236 held-out field photos
+- 🔍 **[Second Look](https://github.com/codeROCK-IZZY/scam-shield)**, paste a suspicious text and see the warning signs quoted from it, where the link really goes and what to do next ([live demo](https://xun7w3ieoxqhwbu4snhyz6r7ee0xlkyr.lambda-url.us-east-1.on.aws/)); **0** false alarms on 80 ordinary modern texts, where the benchmark-trained model alone flagged up to **40%**
 - 🧾 **[Claimable](https://github.com/codeROCK-IZZY/benefits-navigator)**, describe a household in plain words and see which of 8 U.S. benefit programs it likely qualifies for, with the rule behind every answer ([live demo](https://mn3hwv5nncxk3dhl7n5lf3zfrq0btoyv.lambda-url.us-east-1.on.aws/)); **100%** agreement with PolicyEngine US on SNAP and tax-credit eligibility for 400 held-out households
 - 🔎 **[TrialScout](https://github.com/codeROCK-IZZY/clinical-trial-matcher)**, finds clinical trials recruiting now for a patient description and checks every eligibility criterion with evidence ([live demo](https://75hzjrywze3gcawr3rnh7j6uby0pabvg.lambda-url.us-east-1.on.aws/)); held-out NDCG@10 **0.513** on TREC 2022
 - 🩺 **Also new: [Chartwise](https://github.com/codeROCK-IZZY/clinical-records-agent)**, a clinical records agent: it reads prescriptions (OCR), lab reports and FHIR files, and **Nora**, a LangGraph assistant, answers with citations, flags medication and allergy problems, and ignores instructions hidden in documents
@@ -119,6 +120,20 @@ its source with the **page, line or timestamp**. When the files don't contain th
 ## 🚀 Projects
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+### 🌿 [Leafcheck: Leaf Disease Checker](https://github.com/codeROCK-IZZY/crop-doctor)
+**[▶ Try the live demo](https://aiuhtu64amwzsh6aqy4ufwzczq0vmhbi.lambda-url.us-east-1.on.aws/)** · runs free on AWS Lambda
+
+Photograph a sick leaf. Leafcheck shows the **closest matches** among 27 conditions on 13 garden crops, says **how sure it is**, and gives next steps written from **university extension pages**, each with its source. It says **"not sure"** with the three closest options when the photo is ambiguous, and **won't guess** on photos that look nothing like a leaf. Frozen **DINOv2** image model (ONNX, CPU) with a small classifier on top, settings chosen by cross-validation and the held-out set scored once.
+
+📊 Trained on lab photos: **97%** on lab photos, **44%** on real field photos. Trained on field photos: **78%** first guess / **98%** top-3 on 236 held-out field photos when told the plant (PlantDoc paper's fine-tuned best: 70.5%) · "fairly sure" answers right **89%** of the time · 99 of 100 non-leaf photos refused · weak spots and diseases it wasn't taught are listed in the README
+
+`DINOv2` `ONNX Runtime` `scikit-learn` `FastAPI` `distribution shift` `AWS Lambda`
+
+</td>
+</tr>
 <tr>
 <td colspan="2" valign="top">
 
