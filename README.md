@@ -6,7 +6,7 @@
 
 <br/>
 
-<a href="#-projects"><img src="https://img.shields.io/badge/projects-73_shipped-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="73 projects shipped"/></a>
+<a href="#-projects"><img src="https://img.shields.io/badge/projects-74_shipped-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="74 projects shipped"/></a>
 <a href="#-how-i-build"><img src="https://img.shields.io/badge/CI-green_on_every_repo-2ea44f?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI green on every repo"/></a>
 <a href="#-education"><img src="https://img.shields.io/badge/M.S._CS-AI_concentration-1f6feb?style=for-the-badge&logo=academia&logoColor=white" alt="M.S. Computer Science, AI concentration"/></a>
 <a href="#-roles-im-open-to"><img src="https://img.shields.io/badge/status-open_to_opportunities-8957e5?style=for-the-badge" alt="Open to opportunities"/></a>
@@ -14,7 +14,7 @@
 
 <br/><br/>
 
-<img src="assets/stats.svg" alt="Highlights: 73 projects shipped, 92% grounded answer accuracy, 0 prompt-injection data changes, 32 infrastructure tests" width="100%"/>
+<img src="assets/stats.svg" alt="Highlights: 74 projects shipped, 92% grounded answer accuracy, 0 prompt-injection data changes, 32 infrastructure tests" width="100%"/>
 
 <p align="center">
 <a href="#-featured-project">Featured</a> ·
@@ -35,13 +35,14 @@
 > **Recruiter summary (20 seconds)**
 > - **Who:** AI, ML & Cloud Engineer and Full-Stack Developer, who also builds WordPress sites and runs digital marketing.
 > - **Education:** M.S. Computer Science (concentration in Artificial Intelligence) · B.Sc. Information Systems.
-> - **Proof:** 73 production-grade projects with tests, CI and **measured results**, from RAG and LLM agents to ML models, storage engines, mobile apps and an AWS landing zone.
+> - **Proof:** 74 production-grade projects with tests, CI and **measured results**, from RAG and LLM agents to ML models, storage engines, mobile apps and an AWS landing zone.
 > - **Strengths:** shipping end to end (data → model → API → UI → infrastructure), honest evaluation, and security by default.
 > - **Status:** available for hire, based in the United States. Start with the [featured project](#-featured-project).
 
 ### ⚡ Currently
 
-- 🆕 **Newest: [Claimable](https://github.com/codeROCK-IZZY/benefits-navigator)**, describe a household in plain words and see which of 8 U.S. benefit programs it likely qualifies for, with the rule behind every answer ([live demo](https://mn3hwv5nncxk3dhl7n5lf3zfrq0btoyv.lambda-url.us-east-1.on.aws/)); **100%** agreement with PolicyEngine US on SNAP and tax-credit eligibility for 400 held-out households
+- 🆕 **Newest: [Second Look](https://github.com/codeROCK-IZZY/scam-shield)**, paste a suspicious text and see the warning signs quoted from it, where the link really goes and what to do next ([live demo](https://xun7w3ieoxqhwbu4snhyz6r7ee0xlkyr.lambda-url.us-east-1.on.aws/)); **0** false alarms on 80 ordinary modern texts, where the benchmark-trained model alone flagged up to **40%**
+- 🧾 **[Claimable](https://github.com/codeROCK-IZZY/benefits-navigator)**, describe a household in plain words and see which of 8 U.S. benefit programs it likely qualifies for, with the rule behind every answer ([live demo](https://mn3hwv5nncxk3dhl7n5lf3zfrq0btoyv.lambda-url.us-east-1.on.aws/)); **100%** agreement with PolicyEngine US on SNAP and tax-credit eligibility for 400 held-out households
 - 🔎 **[TrialScout](https://github.com/codeROCK-IZZY/clinical-trial-matcher)**, finds clinical trials recruiting now for a patient description and checks every eligibility criterion with evidence ([live demo](https://75hzjrywze3gcawr3rnh7j6uby0pabvg.lambda-url.us-east-1.on.aws/)); held-out NDCG@10 **0.513** on TREC 2022
 - 🩺 **Also new: [Chartwise](https://github.com/codeROCK-IZZY/clinical-records-agent)**, a clinical records agent: it reads prescriptions (OCR), lab reports and FHIR files, and **Nora**, a LangGraph assistant, answers with citations, flags medication and allergy problems, and ignores instructions hidden in documents
 - ✅ **Just shipped 21 projects**: LangGraph agents ([`retention-uplift-agent`](https://github.com/codeROCK-IZZY/retention-uplift-agent), [`text-to-sql-analyst`](https://github.com/codeROCK-IZZY/text-to-sql-analyst)), AWS security ([`iam-least-privilege`](https://github.com/codeROCK-IZZY/iam-least-privilege), [`aws-secret-rotation`](https://github.com/codeROCK-IZZY/aws-secret-rotation)), systems ([`lsm-storage-engine`](https://github.com/codeROCK-IZZY/lsm-storage-engine), [`collab-editor-crdt`](https://github.com/codeROCK-IZZY/collab-editor-crdt)), WordPress and React Native apps
@@ -118,6 +119,20 @@ its source with the **page, line or timestamp**. When the files don't contain th
 ## 🚀 Projects
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+### 🔍 [Second Look: Scam Text Checker](https://github.com/codeROCK-IZZY/scam-shield)
+**[▶ Try the live demo](https://xun7w3ieoxqhwbu4snhyz6r7ee0xlkyr.lambda-url.us-east-1.on.aws/)** · runs free on AWS Lambda
+
+Paste a text you're not sure about. Second Look **marks the exact words** that are warning signs and explains each one, shows **where any link really goes** (look-alike brand domains, throwaway endings, app downloads) without opening it, and says **what to do next**, including what to do if you already tapped or paid. It **never warns without a quoted reason**. An optional **LangGraph** second opinion from a free model can only add caution, and only with quotes that are really in the message.
+
+📊 A text model with **0.996 AUC** on its benchmark flagged **40%** and **22.5%** of two sets of ordinary modern texts, so it only corroborates: Second Look raised **0** false alarms on all 80 · **83%** of held-out scam texts warned about · on scam texts published by US agencies, **58%** of complete messages, with the misses listed in the README
+
+`LangGraph` `FastAPI` `scikit-learn` `TF-IDF + logistic regression` `explainable rules` `AWS Lambda`
+
+</td>
+</tr>
 <tr>
 <td colspan="2" valign="top">
 
