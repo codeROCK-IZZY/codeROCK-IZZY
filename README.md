@@ -6,7 +6,7 @@
 
 <br/>
 
-<a href="#-projects"><img src="https://img.shields.io/badge/projects-71_shipped-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="71 projects shipped"/></a>
+<a href="#-projects"><img src="https://img.shields.io/badge/projects-72_shipped-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="72 projects shipped"/></a>
 <a href="#-how-i-build"><img src="https://img.shields.io/badge/CI-green_on_every_repo-2ea44f?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI green on every repo"/></a>
 <a href="#-education"><img src="https://img.shields.io/badge/M.S._CS-AI_concentration-1f6feb?style=for-the-badge&logo=academia&logoColor=white" alt="M.S. Computer Science, AI concentration"/></a>
 <a href="#-roles-im-open-to"><img src="https://img.shields.io/badge/status-open_to_opportunities-8957e5?style=for-the-badge" alt="Open to opportunities"/></a>
@@ -14,7 +14,7 @@
 
 <br/><br/>
 
-<img src="assets/stats.svg" alt="Highlights: 71 projects shipped, 92% grounded answer accuracy, 0 prompt-injection data changes, 32 infrastructure tests" width="100%"/>
+<img src="assets/stats.svg" alt="Highlights: 72 projects shipped, 92% grounded answer accuracy, 0 prompt-injection data changes, 32 infrastructure tests" width="100%"/>
 
 <p align="center">
 <a href="#-featured-project">Featured</a> ·
@@ -35,13 +35,14 @@
 > **Recruiter summary (20 seconds)**
 > - **Who:** AI, ML & Cloud Engineer and Full-Stack Developer, who also builds WordPress sites and runs digital marketing.
 > - **Education:** M.S. Computer Science (concentration in Artificial Intelligence) · B.Sc. Information Systems.
-> - **Proof:** 71 production-grade projects with tests, CI and **measured results**, from RAG and LLM agents to ML models, storage engines, mobile apps and an AWS landing zone.
+> - **Proof:** 72 production-grade projects with tests, CI and **measured results**, from RAG and LLM agents to ML models, storage engines, mobile apps and an AWS landing zone.
 > - **Strengths:** shipping end to end (data → model → API → UI → infrastructure), honest evaluation, and security by default.
 > - **Status:** available for hire, based in the United States. Start with the [featured project](#-featured-project).
 
 ### ⚡ Currently
 
-- 🆕 **Newest: [Chartwise](https://github.com/codeROCK-IZZY/clinical-records-agent)**, a clinical records agent: it reads prescriptions (OCR), lab reports and FHIR files, and **Nora**, a LangGraph assistant, answers with citations, flags medication and allergy problems, and ignores instructions hidden in documents
+- 🆕 **Newest: [TrialScout](https://github.com/codeROCK-IZZY/clinical-trial-matcher)**, finds clinical trials recruiting now for a patient description and checks every eligibility criterion with evidence ([live demo](https://75hzjrywze3gcawr3rnh7j6uby0pabvg.lambda-url.us-east-1.on.aws/)); held-out NDCG@10 **0.513** on TREC 2022
+- 🩺 **Also new: [Chartwise](https://github.com/codeROCK-IZZY/clinical-records-agent)**, a clinical records agent: it reads prescriptions (OCR), lab reports and FHIR files, and **Nora**, a LangGraph assistant, answers with citations, flags medication and allergy problems, and ignores instructions hidden in documents
 - ✅ **Just shipped 21 projects**: LangGraph agents ([`retention-uplift-agent`](https://github.com/codeROCK-IZZY/retention-uplift-agent), [`text-to-sql-analyst`](https://github.com/codeROCK-IZZY/text-to-sql-analyst)), AWS security ([`iam-least-privilege`](https://github.com/codeROCK-IZZY/iam-least-privilege), [`aws-secret-rotation`](https://github.com/codeROCK-IZZY/aws-secret-rotation)), systems ([`lsm-storage-engine`](https://github.com/codeROCK-IZZY/lsm-storage-engine), [`collab-editor-crdt`](https://github.com/codeROCK-IZZY/collab-editor-crdt)), WordPress and React Native apps
 - 🧪 **Every one measured**: each README leads with an evaluation against the usual approach, including the results that missed their target
 - 💬 **Ask me about** RAG that cites its sources, guarding LLM agents with human approval, crash-testing a storage engine, and testing infrastructure without an AWS account
@@ -116,6 +117,20 @@ its source with the **page, line or timestamp**. When the files don't contain th
 ## 🚀 Projects
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+### 🔎 [TrialScout: Clinical Trial Matcher](https://github.com/codeROCK-IZZY/clinical-trial-matcher)
+**[▶ Try the live demo](https://75hzjrywze3gcawr3rnh7j6uby0pabvg.lambda-url.us-east-1.on.aws/)** · runs free on AWS Lambda
+
+Describe a patient in plain words and get **trials recruiting now** from the ClinicalTrials.gov API, each with a **criterion-by-criterion checklist**: met, conflict or not mentioned, citing the patient's own words, with **negation handled** ("no brain metastases" is not evidence of them). An optional **LangGraph** review by a free model only counts a verdict if it **quotes the description verbatim**; identifiers are **masked** first. Web app, REST API and an **MCP server**.
+
+📊 TREC 2022, topics held out before any code: **NDCG@10 0.513** vs 0.413 for keyword search · **4.5 of the top 10** are trials the patient is eligible for · a cross-encoder re-ranker **hurt** (0.453 → 0.351) and was left out
+
+`LangGraph` `MCP` `FastAPI` `BM25` `bge-small ONNX` `ClinicalTrials.gov API` `AWS Lambda`
+
+</td>
+</tr>
 <tr>
 <td colspan="2" valign="top">
 
