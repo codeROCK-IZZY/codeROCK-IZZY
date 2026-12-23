@@ -6,7 +6,7 @@
 
 <br/>
 
-<a href="#-projects"><img src="https://img.shields.io/badge/projects-77_shipped-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="77 projects shipped"/></a>
+<a href="#-projects"><img src="https://img.shields.io/badge/projects-78_shipped-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="78 projects shipped"/></a>
 <a href="#-how-i-build"><img src="https://img.shields.io/badge/CI-green_on_every_repo-2ea44f?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI green on every repo"/></a>
 <a href="#-education"><img src="https://img.shields.io/badge/M.S._CS-AI_concentration-1f6feb?style=for-the-badge&logo=academia&logoColor=white" alt="M.S. Computer Science, AI concentration"/></a>
 <a href="#-roles-im-open-to"><img src="https://img.shields.io/badge/status-open_to_opportunities-8957e5?style=for-the-badge" alt="Open to opportunities"/></a>
@@ -14,7 +14,7 @@
 
 <br/><br/>
 
-<img src="assets/stats.svg" alt="Highlights: 77 projects shipped, 92% grounded answer accuracy, 0 prompt-injection data changes, 32 infrastructure tests" width="100%"/>
+<img src="assets/stats.svg" alt="Highlights: 78 projects shipped, 92% grounded answer accuracy, 0 prompt-injection data changes, 32 infrastructure tests" width="100%"/>
 
 <p align="center">
 <a href="#-featured-project">Featured</a> ·
@@ -35,13 +35,14 @@
 > **Recruiter summary (20 seconds)**
 > - **Who:** AI, ML & Cloud Engineer and Full-Stack Developer, who also builds WordPress sites and runs digital marketing.
 > - **Education:** M.S. Computer Science (concentration in Artificial Intelligence) · B.Sc. Information Systems.
-> - **Proof:** 77 production-grade projects with tests, CI and **measured results**, from RAG and LLM agents to ML models, storage engines, mobile apps and an AWS landing zone.
+> - **Proof:** 78 production-grade projects with tests, CI and **measured results**, from RAG and LLM agents to ML models, storage engines, mobile apps and an AWS landing zone.
 > - **Strengths:** shipping end to end (data → model → API → UI → infrastructure), honest evaluation, and security by default.
 > - **Status:** available for hire, based in the United States. Start with the [featured project](#-featured-project).
 
 ### ⚡ Currently
 
-- 🆕 **Newest: [Fixfirst](https://github.com/codeROCK-IZZY/vuln-triage)**, drop in a lockfile and see which vulnerable dependencies to fix first, with reasons and an upgrade verified against OSV ([live demo](https://t6zj3s2buz26rn6msp3ibircja0gdcta.lambda-url.us-east-1.on.aws/)); backtested on 24 held-out months, its top 5% held **23** of 47 CVEs CISA later confirmed exploited, against **11** for CVSS alone
+- 🆕 **Newest: [Curbcut](https://github.com/codeROCK-IZZY/accessibility-fixer)**, enter a web page and get the fixes for its most common accessibility failures, each worked out from evidence on the page and re-checked with axe-core, plus a list of what needs a person ([live demo](https://ekkftayofxte3ahytrcvguelcu0unyll.lambda-url.us-east-1.on.aws/)); on **240 held-out .gov sites** it fixed **987 of 1,286** failures with **0** kept fixes still failing, while image descriptions (**30 of 241**) mostly went to a person by design
+- 🏷️ **[Fixfirst](https://github.com/codeROCK-IZZY/vuln-triage)**, drop in a lockfile and see which vulnerable dependencies to fix first, with reasons and an upgrade verified against OSV ([live demo](https://t6zj3s2buz26rn6msp3ibircja0gdcta.lambda-url.us-east-1.on.aws/)); backtested on 24 held-out months, its top 5% held **23** of 47 CVEs CISA later confirmed exploited, against **11** for CVSS alone
 - 🧾 **[Itemize](https://github.com/codeROCK-IZZY/medical-bill-fighter)**, upload a medical bill (PDF, photo or text) and it re-adds every line, marks likely errors, says which federal billing protections apply and writes the letters ([live demo](https://bkm56jnwxtltzjeilh5md55g2u0ussdr.lambda-url.us-east-1.on.aws/)); **8/8** amounts due read right on held-out hospital sample bills and **94/96** planted errors caught on held-out synthetic statements, while its arithmetic checks still misfired on **3 of 5** correct real bills, which the app now tells users
 - 🌿 **[Leafcheck](https://github.com/codeROCK-IZZY/crop-doctor)**, photograph a sick leaf and get the closest matches among 27 conditions on 13 crops, how sure it is, and sourced extension advice ([live demo](https://aiuhtu64amwzsh6aqy4ufwzczq0vmhbi.lambda-url.us-east-1.on.aws/)); a lab-photo model scoring **97%** on lab photos fell to **44%** on real field photos, so it trains on field photos: **78%** first guess and **98%** top-3 on 236 held-out field photos when told the plant
 - 🔍 **[Second Look](https://github.com/codeROCK-IZZY/scam-shield)**, paste a suspicious text and see the warning signs quoted from it, where the link really goes and what to do next ([live demo](https://xun7w3ieoxqhwbu4snhyz6r7ee0xlkyr.lambda-url.us-east-1.on.aws/)); **0** false alarms on 80 ordinary modern texts, where the benchmark-trained model alone flagged up to **40%**
@@ -122,6 +123,20 @@ its source with the **page, line or timestamp**. When the files don't contain th
 ## 🚀 Projects
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+### ♿ [Curbcut: Accessibility Fixes, Verified](https://github.com/codeROCK-IZZY/accessibility-fixer)
+**[▶ Try the live demo](https://ekkftayofxte3ahytrcvguelcu0unyll.lambda-url.us-east-1.on.aws/)** · runs free on AWS Lambda
+
+Enter a page address. Curbcut opens it in headless Chrome, audits it with **axe-core** (WCAG 2.1 AA), and repairs each failure **only from evidence on the page**: a link's destination, an icon's class, a field's name, the site's own colors (contrast fixed by moving **OKLCH lightness** only, so the hue stays). Every fix is re-checked by axe on the element **and** the whole page; a fix that fails or breaks something nearby is undone. Output is source changes (template attributes, a CSS patch), not an overlay. **SSRF-guarded** public demo; CLI that can gate a build.
+
+📊 Frozen before any fixer code, then run once on **240 held-out .gov home pages** (cities, counties, districts, states): **987 of 1,286** failures fixed (**76.7%**; 90.2% without one 192-photo gallery), **67 of 103** pages fully fixed, **0** kept fixes still failing · the honest part: only **30 of 241** missing image descriptions could be fixed from page evidence, and **12** new failures appeared on 4 pages after fixing
+
+`axe-core` `Playwright` `WCAG 2.1` `OKLCH` `Node.js` `AWS Lambda`
+
+</td>
+</tr>
 <tr>
 <td colspan="2" valign="top">
 
